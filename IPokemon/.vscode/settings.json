@@ -1,0 +1,11 @@
+{
+    "workbench.colorCustomizations": {
+        "sash.hoverBorder": "#83c5c8",
+        "statusBar.background": "#60b4b8",
+        "statusBar.foreground": "#15202b",
+        "statusBarItem.hoverBackground": "#479a9e",
+        "statusBarItem.remoteBackground": "#60b4b8",
+        "statusBarItem.remoteForeground": "#15202b"
+    },
+    "peacock.color": "#60b4b8"
+}
