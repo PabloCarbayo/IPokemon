@@ -1,0 +1,28 @@
+﻿<Page
+    x:Class="IPokemon.AcercadePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:IPokemon"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="20">
+            <TextBlock Text="Acerca de IPokemon" FontSize="32" FontWeight="Bold" TextAlignment="Center"/>
+            <TextBlock Text="Autores:" FontSize="20" FontWeight="SemiBold"/>
+            <StackPanel>
+                <TextBlock Text="• Nombre: Pablo Carbayo Aranda" FontSize="16"/>
+                <TextBlock Text="  Email: pablo.carbayo@alu.uclm.es" FontSize="14"/>
+                <TextBlock Text="• Nombre: Asier Lizcano Castaño" FontSize="16"/>
+                <TextBlock Text="  Email: asier.lizcano@alu.uclm.es" FontSize="14"/>
+                <!-- Añade más autores si es necesario -->
+            </StackPanel>
+            <TextBlock Text="Versión: 0.1.0" FontSize="16" Margin="0,10,0,0"/>
+            <TextBlock Text="Proyecto realizado como práctica de desarrollo de aplicaciones UWP. Todos los derechos reservados. Inspirado en el universo Pokémon." 
+                       FontSize="14" TextAlignment="Center" TextWrapping="Wrap" Width="400"/>
+        </StackPanel>
+    </Grid>
+</Page>
+

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{76F5F129-80A6-4C1F-8745-E1328C0AFAC2}</ProjectGuid>
+    <OutputType>AppContainerExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>IPokemon</RootNamespace>
+    <AssemblyName>IPokemon</AssemblyName>
+    <DefaultLanguage>es-ES</DefaultLanguage>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetPlatformVersion Condition=" '$(TargetPlatformVersion)' == '' ">10.0.26100.0</TargetPlatformVersion>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <MinimumVisualStudioVersion>14</MinimumVisualStudioVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{A5A43C5B-DE2A-4C0C-9213-0A381AF9435A};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WindowsXamlEnableOverview>true</WindowsXamlEnableOverview>
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM'">
+    <OutputPath>bin\ARM\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM64'">
+    <OutputPath>bin\ARM64\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AcercadePage.xaml.cs">
+      <DependentUpon>AcercadePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="CombatePage.xaml.cs">
+      <DependentUpon>CombatePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Combate\PokemonCombateState.cs" />
+    <Compile Include="Combate_DosJugadoresPage.xaml.cs">
+      <DependentUpon>Combate_DosJugadoresPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Combate_UnJugadorPage.xaml.cs">
+      <DependentUpon>Combate_UnJugadorPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="InfoPokemonPage.xaml.cs">
+      <DependentUpon>InfoPokemonPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="iPokemon.cs" />
+    <Compile Include="MainPage.xaml.cs">
+      <DependentUpon>MainPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokedexPage.xaml.cs">
+      <DependentUpon>PokedexPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokemonControl\BulbasaurRH.xaml.cs">
+      <DependentUpon>BulbasaurRH.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokemonControl\DunsparcePCA.xaml.cs">
+      <DependentUpon>DunsparcePCA.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokemonControl\GengarJMC.xaml.cs">
+      <DependentUpon>GengarJMC.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokemonControl\SwabluSCP.xaml.cs">
+      <DependentUpon>SwabluSCP.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokemonControl\VictiniLDM.xaml.cs">
+      <DependentUpon>VictiniLDM.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppxManifest Include="Package.appxmanifest">
+      <SubType>Designer</SubType>
+    </AppxManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\AssetsBulbasurALC\arabn.png" />
+    <Content Include="Assets\AssetsBulbasurALC\bosque.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Bostezo.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\bulbasaur.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\Cansado.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\corazon.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Curación.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\Derrota.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\energia.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Escudo.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\Golpe.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\Herido.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\lagrima.png" />
+    <Content Include="Assets\AssetsBulbasurALC\latigo.mp3" />
+    <Content Include="Assets\AssetsBulbasurALC\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\AssetsBulbasurALC\red-potion.png" />
+    <Content Include="Assets\AssetsBulbasurALC\SplashScreen.scale-200.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\AssetsBulbasurALC\StoreLogo.png" />
+    <Content Include="Assets\AssetsBulbasurALC\Wide310x150Logo.scale-200.png" />
+    <Content Include="Assets\AssetsBulbasurALC\yellow-potion.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\burbujasVeneno.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\corazon.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\curacion.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\curacion_soundEffect.mp3" />
+    <Content Include="Assets\AssetsDunsparcePCA\energia.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\escudo.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\escudo_soundEffect.mp3" />
+    <Content Include="Assets\AssetsDunsparcePCA\fondo.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\imFlecha.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\piedra.PNG" />
+    <Content Include="Assets\AssetsDunsparcePCA\piedras_soundEffect.mp3" />
+    <Content Include="Assets\AssetsDunsparcePCA\pocaVida_soundEffect.mp3" />
+    <Content Include="Assets\AssetsDunsparcePCA\red-potion.png" />
+    <Content Include="Assets\AssetsDunsparcePCA\veneno_soundEffect.mp3" />
+    <Content Include="Assets\AssetsDunsparcePCA\yellow-potion.png" />
+    <Content Include="Assets\AssetsGengarJMC\corazon.png" />
+    <Content Include="Assets\AssetsGengarJMC\energia.png" />
+    <Content Include="Assets\AssetsGengarJMC\Fondo.jpg" />
+    <Content Include="Assets\AssetsGengarJMC\Fondo2.jpg" />
+    <Content Include="Assets\AssetsGengarJMC\mano_sombra.png" />
+    <Content Include="Assets\AssetsGengarJMC\Nubes.png" />
+    <Content Include="Assets\AssetsGengarJMC\red-potion.png" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\AtaqueDebil.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\AtaqueFuerte.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\Cansado.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\Curacion.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\Derrotado.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\Escudo.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\Sounds\Herido.mp3" />
+    <Content Include="Assets\AssetsGengarJMC\tirita.png" />
+    <Content Include="Assets\AssetsGengarJMC\yellow-potion.png" />
+    <Content Include="Assets\AssetsVictiniLDM\bola de fuego.png" />
+    <Content Include="Assets\AssetsVictiniLDM\corazon.png" />
+    <Content Include="Assets\AssetsVictiniLDM\curacion.png" />
+    <Content Include="Assets\AssetsVictiniLDM\energia.png" />
+    <Content Include="Assets\AssetsVictiniLDM\escudo.png" />
+    <Content Include="Assets\AssetsVictiniLDM\espiral.png" />
+    <Content Include="Assets\AssetsVictiniLDM\explosion_1.mp3" />
+    <Content Include="Assets\AssetsVictiniLDM\fire-whoosh.mp3" />
+    <Content Include="Assets\AssetsVictiniLDM\fireworks.mp3" />
+    <Content Include="Assets\AssetsVictiniLDM\fondo.png" />
+    <Content Include="Assets\AssetsVictiniLDM\fuego-Photoroom.png" />
+    <Content Include="Assets\AssetsVictiniLDM\fuegos.mp3" />
+    <Content Include="Assets\AssetsVictiniLDM\llama.png" />
+    <Content Include="Assets\AssetsVictiniLDM\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\AssetsVictiniLDM\ojo_cerrado.png" />
+    <Content Include="Assets\AssetsVictiniLDM\pokemon-opening.mp3" />
+    <Content Include="Assets\AssetsVictiniLDM\rasguno.png" />
+    <Content Include="Assets\AssetsVictiniLDM\recovery.mp3" />
+    <Content Include="Assets\AssetsVictiniLDM\red-potion.png" />
+    <Content Include="Assets\AssetsVictiniLDM\SplashScreen.scale-200.png" />
+    <Content Include="Assets\AssetsVictiniLDM\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\AssetsVictiniLDM\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\AssetsVictiniLDM\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\AssetsVictiniLDM\StoreLogo.png" />
+    <Content Include="Assets\AssetsVictiniLDM\Wide310x150Logo.scale-200.png" />
+    <Content Include="Assets\AssetsVictiniLDM\yellow-potion.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Ataque_débil.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Ataque_fuerte %28mp3cut.net%29.mp3" />
+    <Content Include="Assets\AssetsSwabluSCP\corazon.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Derrotado.mp3" />
+    <Content Include="Assets\AssetsSwabluSCP\Débil.mp3" />
+    <Content Include="Assets\AssetsSwabluSCP\energia.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Escudo.mp3" />
+    <Content Include="Assets\AssetsSwabluSCP\Escudo.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Fondo_cielo.jpg" />
+    <Content Include="Assets\AssetsSwabluSCP\Herido.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Nube.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Rayo.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Recuperación.mp3" />
+    <Content Include="Assets\AssetsSwabluSCP\Recuperación.png" />
+    <Content Include="Assets\AssetsSwabluSCP\red-potion.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Tornado.png" />
+    <Content Include="Assets\AssetsSwabluSCP\Viento.mp3" />
+    <Content Include="Assets\AssetsSwabluSCP\yellow-potion.png" />
+    <Content Include="Assets\INICIO.jpg" />
+    <Content Include="Assets\pokeball_icono.png" />
+    <Content Include="Assets\Pokedex\azumarill.png" />
+    <Content Include="Assets\Pokedex\bulbasaur.png" />
+    <Content Include="Assets\Pokedex\corphish.png" />
+    <Content Include="Assets\Pokedex\dunsparce.png" />
+    <Content Include="Assets\Pokedex\gardevoir.png" />
+    <Content Include="Assets\Pokedex\gengar.png" />
+    <Content Include="Assets\Pokedex\geodude.png" />
+    <Content Include="Assets\Pokedex\golbat.png" />
+    <Content Include="Assets\Pokedex\horsea.png" />
+    <Content Include="Assets\Pokedex\mimikyu.png" />
+    <Content Include="Assets\Pokedex\oshawott.png" />
+    <Content Include="Assets\Pokedex\pachirisu.png" />
+    <Content Include="Assets\Pokedex\pichu.png" />
+    <Content Include="Assets\Pokedex\pignite.png" />
+    <Content Include="Assets\Pokedex\porygon.png" />
+    <Content Include="Assets\Pokedex\psyduck.png" />
+    <Content Include="Assets\Pokedex\regice.png" />
+    <Content Include="Assets\Pokedex\riolu.png" />
+    <Content Include="Assets\Pokedex\rowlet.png" />
+    <Content Include="Assets\Pokedex\sprigatito.png" />
+    <Content Include="Assets\Pokedex\swablu.png" />
+    <Content Include="Assets\Pokedex\victini.png" />
+    <Content Include="Assets\Pokedex\wartortle.png" />
+    <Content Include="Assets\Pokedex\zygarde.png" />
+    <Content Include="Assets\StoreLogo.scale-400.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Acero.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Agua.png" />
+    <Content Include="Assets\Tipo_P\Tipo_aire.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Bicho.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Dragón.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Electrico.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Estelar.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Fantasma.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Fuego.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Hada.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Hielo.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Hierva.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Lucha.png" />
+    <Content Include="Assets\Tipo_P\Tipo_normal.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Oscuridad.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Phsiquico.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Roca.png" />
+    <Content Include="Assets\Tipo_P\Tipo_Tierra.png" />
+    <Content Include="Assets\Tipo_P\Tipo_veneno.png" />
+    <Content Include="Properties\Default.rd.xml" />
+    <Content Include="Assets\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\SplashScreen.scale-200.png" />
+    <Content Include="Assets\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Page Include="AcercadePage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="CombatePage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Combate_DosJugadoresPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Combate_UnJugadorPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="InfoPokemonPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="PokedexPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="PokemonControl\BulbasaurRH.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="PokemonControl\DunsparcePCA.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="PokemonControl\GengarJMC.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="PokemonControl\SwabluSCP.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="PokemonControl\VictiniLDM.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETCore.UniversalWindowsPlatform">
+      <Version>6.2.14</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Toolkit.Uwp.Notifications">
+      <Version>7.1.3</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup Condition=" '$(VisualStudioVersion)' == '' or '$(VisualStudioVersion)' &lt; '14.0' ">
+    <VisualStudioVersion>14.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\WindowsXaml\v$(VisualStudioVersion)\Microsoft.Windows.UI.Xaml.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

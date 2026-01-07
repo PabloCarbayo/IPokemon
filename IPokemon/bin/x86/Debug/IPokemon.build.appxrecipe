@@ -1,0 +1,631 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>ASUS-DE-PABLO</Machine>
+    <WindowsUser>pca_p</WindowsUser>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetOsVersion>10.0</TargetOsVersion>
+    <TargetOsDescription>Windows 10.0</TargetOsDescription>
+    <SolutionConfiguration>Debug|x86</SolutionConfiguration>
+    <PackageArchitecture>x86</PackageArchitecture>
+    <PackageIdentityName>8dd63489-efe2-4d4e-bf5e-f297f7d6bf76</PackageIdentityName>
+    <PackageIdentityPublisher>CN=pca_p</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\pca_p\source\repos\IPokemon\IPokemon\obj\x86\Debug\</IntermediateOutputPath>
+    <RemoteDeploymentType></RemoteDeploymentType>
+    <PackageRegistrationPath></PackageRegistrationPath>
+    <RemoveNonLayoutFiles>true</RemoveNonLayoutFiles>
+    <DeployOptionalPackages>false</DeployOptionalPackages>
+    <WindowsSdkPath>C:\Program Files %28x86%29\Windows Kits\10\</WindowsSdkPath>
+    <LayoutDir>C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\AppX</LayoutDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\Core\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\IPokemon.exe">
+      <PackagePath>entrypoint\IPokemon.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\.nuget\packages\microsoft.toolkit.uwp.notifications\7.1.3\lib\uap10.0.16299\Microsoft.Toolkit.Uwp.Notifications.dll">
+      <PackagePath>Microsoft.Toolkit.Uwp.Notifications.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.netcore.universalwindowsplatform\6.2.14\runtimes\win10-x86\lib\uap10.0.15138\System.Runtime.dll">
+      <PackagePath>System.Runtime.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Windows Kits\10\bin\10.0.26100.0\XamlCompiler\Microsoft.UI.Xaml.Markup.winmd">
+      <PackagePath>Microsoft.UI.Xaml.Markup.winmd</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\arabn.png">
+      <PackagePath>Assets\AssetsBulbasurALC\arabn.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\bosque.png">
+      <PackagePath>Assets\AssetsBulbasurALC\bosque.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\corazon.png">
+      <PackagePath>Assets\AssetsBulbasurALC\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\energia.png">
+      <PackagePath>Assets\AssetsBulbasurALC\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\lagrima.png">
+      <PackagePath>Assets\AssetsBulbasurALC\lagrima.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\LockScreenLogo.scale-200.png">
+      <PackagePath>Assets\AssetsBulbasurALC\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\red-potion.png">
+      <PackagePath>Assets\AssetsBulbasurALC\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\SplashScreen.scale-200.png">
+      <PackagePath>Assets\AssetsBulbasurALC\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Square150x150Logo.scale-200.png">
+      <PackagePath>Assets\AssetsBulbasurALC\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Square44x44Logo.scale-200.png">
+      <PackagePath>Assets\AssetsBulbasurALC\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Assets\AssetsBulbasurALC\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\StoreLogo.png">
+      <PackagePath>Assets\AssetsBulbasurALC\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Wide310x150Logo.scale-200.png">
+      <PackagePath>Assets\AssetsBulbasurALC\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\yellow-potion.png">
+      <PackagePath>Assets\AssetsBulbasurALC\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\burbujasVeneno.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\burbujasVeneno.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\corazon.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\curacion.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\curacion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\energia.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\escudo.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\fondo.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\fondo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\imFlecha.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\imFlecha.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\piedra.PNG">
+      <PackagePath>Assets\AssetsDunsparcePCA\piedra.PNG</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\red-potion.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\yellow-potion.png">
+      <PackagePath>Assets\AssetsDunsparcePCA\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\corazon.png">
+      <PackagePath>Assets\AssetsGengarJMC\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\energia.png">
+      <PackagePath>Assets\AssetsGengarJMC\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\mano_sombra.png">
+      <PackagePath>Assets\AssetsGengarJMC\mano_sombra.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Nubes.png">
+      <PackagePath>Assets\AssetsGengarJMC\Nubes.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\red-potion.png">
+      <PackagePath>Assets\AssetsGengarJMC\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\tirita.png">
+      <PackagePath>Assets\AssetsGengarJMC\tirita.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\yellow-potion.png">
+      <PackagePath>Assets\AssetsGengarJMC\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\bola de fuego.png">
+      <PackagePath>Assets\AssetsVictiniLDM\bola de fuego.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\corazon.png">
+      <PackagePath>Assets\AssetsVictiniLDM\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\curacion.png">
+      <PackagePath>Assets\AssetsVictiniLDM\curacion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\energia.png">
+      <PackagePath>Assets\AssetsVictiniLDM\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\escudo.png">
+      <PackagePath>Assets\AssetsVictiniLDM\escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\espiral.png">
+      <PackagePath>Assets\AssetsVictiniLDM\espiral.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\fondo.png">
+      <PackagePath>Assets\AssetsVictiniLDM\fondo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\fuego-Photoroom.png">
+      <PackagePath>Assets\AssetsVictiniLDM\fuego-Photoroom.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\llama.png">
+      <PackagePath>Assets\AssetsVictiniLDM\llama.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\LockScreenLogo.scale-200.png">
+      <PackagePath>Assets\AssetsVictiniLDM\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\ojo_cerrado.png">
+      <PackagePath>Assets\AssetsVictiniLDM\ojo_cerrado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\rasguno.png">
+      <PackagePath>Assets\AssetsVictiniLDM\rasguno.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\red-potion.png">
+      <PackagePath>Assets\AssetsVictiniLDM\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\SplashScreen.scale-200.png">
+      <PackagePath>Assets\AssetsVictiniLDM\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\Square150x150Logo.scale-200.png">
+      <PackagePath>Assets\AssetsVictiniLDM\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\Square44x44Logo.scale-200.png">
+      <PackagePath>Assets\AssetsVictiniLDM\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Assets\AssetsVictiniLDM\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\StoreLogo.png">
+      <PackagePath>Assets\AssetsVictiniLDM\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\Wide310x150Logo.scale-200.png">
+      <PackagePath>Assets\AssetsVictiniLDM\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\yellow-potion.png">
+      <PackagePath>Assets\AssetsVictiniLDM\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Ataque_débil.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Ataque_débil.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\corazon.png">
+      <PackagePath>Assets\AssetsSwabluSCP\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\energia.png">
+      <PackagePath>Assets\AssetsSwabluSCP\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Escudo.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Herido.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Herido.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Nube.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Nube.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Rayo.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Rayo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Recuperación.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Recuperación.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\red-potion.png">
+      <PackagePath>Assets\AssetsSwabluSCP\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Tornado.png">
+      <PackagePath>Assets\AssetsSwabluSCP\Tornado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\yellow-potion.png">
+      <PackagePath>Assets\AssetsSwabluSCP\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\pokeball_icono.png">
+      <PackagePath>Assets\pokeball_icono.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\azumarill.png">
+      <PackagePath>Assets\Pokedex\azumarill.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\bulbasaur.png">
+      <PackagePath>Assets\Pokedex\bulbasaur.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\corphish.png">
+      <PackagePath>Assets\Pokedex\corphish.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\dunsparce.png">
+      <PackagePath>Assets\Pokedex\dunsparce.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\gardevoir.png">
+      <PackagePath>Assets\Pokedex\gardevoir.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\gengar.png">
+      <PackagePath>Assets\Pokedex\gengar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\geodude.png">
+      <PackagePath>Assets\Pokedex\geodude.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\golbat.png">
+      <PackagePath>Assets\Pokedex\golbat.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\horsea.png">
+      <PackagePath>Assets\Pokedex\horsea.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\mimikyu.png">
+      <PackagePath>Assets\Pokedex\mimikyu.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\oshawott.png">
+      <PackagePath>Assets\Pokedex\oshawott.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\pachirisu.png">
+      <PackagePath>Assets\Pokedex\pachirisu.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\pichu.png">
+      <PackagePath>Assets\Pokedex\pichu.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\pignite.png">
+      <PackagePath>Assets\Pokedex\pignite.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\porygon.png">
+      <PackagePath>Assets\Pokedex\porygon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\psyduck.png">
+      <PackagePath>Assets\Pokedex\psyduck.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\regice.png">
+      <PackagePath>Assets\Pokedex\regice.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\riolu.png">
+      <PackagePath>Assets\Pokedex\riolu.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\rowlet.png">
+      <PackagePath>Assets\Pokedex\rowlet.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\sprigatito.png">
+      <PackagePath>Assets\Pokedex\sprigatito.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\swablu.png">
+      <PackagePath>Assets\Pokedex\swablu.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\victini.png">
+      <PackagePath>Assets\Pokedex\victini.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\wartortle.png">
+      <PackagePath>Assets\Pokedex\wartortle.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Pokedex\zygarde.png">
+      <PackagePath>Assets\Pokedex\zygarde.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\StoreLogo.scale-400.png">
+      <PackagePath>Assets\StoreLogo.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Acero.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Acero.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Agua.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Agua.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_aire.png">
+      <PackagePath>Assets\Tipo_P\Tipo_aire.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Bicho.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Bicho.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Dragón.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Dragón.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Electrico.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Electrico.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Estelar.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Estelar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Fantasma.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Fantasma.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Fuego.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Fuego.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Hada.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Hada.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Hielo.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Hielo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Hierva.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Hierva.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Lucha.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Lucha.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_normal.png">
+      <PackagePath>Assets\Tipo_P\Tipo_normal.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Oscuridad.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Oscuridad.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Phsiquico.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Phsiquico.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Roca.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Roca.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_Tierra.png">
+      <PackagePath>Assets\Tipo_P\Tipo_Tierra.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Tipo_P\Tipo_veneno.png">
+      <PackagePath>Assets\Tipo_P\Tipo_veneno.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\LockScreenLogo.scale-200.png">
+      <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\SplashScreen.scale-200.png">
+      <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Square150x150Logo.scale-200.png">
+      <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Square44x44Logo.scale-200.png">
+      <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\Wide310x150Logo.scale-200.png">
+      <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Bostezo.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Bostezo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\bulbasaur.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\bulbasaur.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Cansado.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Cansado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Curación.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Curación.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Derrota.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Derrota.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Escudo.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Golpe.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Golpe.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\Herido.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\Herido.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsBulbasurALC\latigo.mp3">
+      <PackagePath>Assets\AssetsBulbasurALC\latigo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\curacion_soundEffect.mp3">
+      <PackagePath>Assets\AssetsDunsparcePCA\curacion_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\escudo_soundEffect.mp3">
+      <PackagePath>Assets\AssetsDunsparcePCA\escudo_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\piedras_soundEffect.mp3">
+      <PackagePath>Assets\AssetsDunsparcePCA\piedras_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\pocaVida_soundEffect.mp3">
+      <PackagePath>Assets\AssetsDunsparcePCA\pocaVida_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsDunsparcePCA\veneno_soundEffect.mp3">
+      <PackagePath>Assets\AssetsDunsparcePCA\veneno_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\AtaqueDebil.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\AtaqueDebil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\AtaqueFuerte.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\AtaqueFuerte.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\Cansado.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\Cansado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\Curacion.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\Curacion.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\Derrotado.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\Derrotado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\Escudo.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Sounds\Herido.mp3">
+      <PackagePath>Assets\AssetsGengarJMC\Sounds\Herido.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\explosion_1.mp3">
+      <PackagePath>Assets\AssetsVictiniLDM\explosion_1.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\fire-whoosh.mp3">
+      <PackagePath>Assets\AssetsVictiniLDM\fire-whoosh.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\fireworks.mp3">
+      <PackagePath>Assets\AssetsVictiniLDM\fireworks.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\fuegos.mp3">
+      <PackagePath>Assets\AssetsVictiniLDM\fuegos.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\pokemon-opening.mp3">
+      <PackagePath>Assets\AssetsVictiniLDM\pokemon-opening.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsVictiniLDM\recovery.mp3">
+      <PackagePath>Assets\AssetsVictiniLDM\recovery.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Ataque_fuerte %28mp3cut.net%29.mp3">
+      <PackagePath>Assets\AssetsSwabluSCP\Ataque_fuerte %28mp3cut.net%29.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Derrotado.mp3">
+      <PackagePath>Assets\AssetsSwabluSCP\Derrotado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Débil.mp3">
+      <PackagePath>Assets\AssetsSwabluSCP\Débil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Escudo.mp3">
+      <PackagePath>Assets\AssetsSwabluSCP\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Recuperación.mp3">
+      <PackagePath>Assets\AssetsSwabluSCP\Recuperación.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Viento.mp3">
+      <PackagePath>Assets\AssetsSwabluSCP\Viento.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Fondo.jpg">
+      <PackagePath>Assets\AssetsGengarJMC\Fondo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsGengarJMC\Fondo2.jpg">
+      <PackagePath>Assets\AssetsGengarJMC\Fondo2.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\AssetsSwabluSCP\Fondo_cielo.jpg">
+      <PackagePath>Assets\AssetsSwabluSCP\Fondo_cielo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Assets\INICIO.jpg">
+      <PackagePath>Assets\INICIO.jpg</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\Properties\Default.rd.xml">
+      <PackagePath>Properties\Default.rd.xml</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\IPokemon.xr.xml">
+      <PackagePath>IPokemon.xr.xml</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\App.xbf">
+      <PackagePath>App.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\AcercadePage.xbf">
+      <PackagePath>AcercadePage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\CombatePage.xbf">
+      <PackagePath>CombatePage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\Combate_DosJugadoresPage.xbf">
+      <PackagePath>Combate_DosJugadoresPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\Combate_UnJugadorPage.xbf">
+      <PackagePath>Combate_UnJugadorPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\InfoPokemonPage.xbf">
+      <PackagePath>InfoPokemonPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\MainPage.xbf">
+      <PackagePath>MainPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\PokedexPage.xbf">
+      <PackagePath>PokedexPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\PokemonControl\BulbasaurRH.xbf">
+      <PackagePath>PokemonControl\BulbasaurRH.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\PokemonControl\DunsparcePCA.xbf">
+      <PackagePath>PokemonControl\DunsparcePCA.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\PokemonControl\GengarJMC.xbf">
+      <PackagePath>PokemonControl\GengarJMC.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\PokemonControl\SwabluSCP.xbf">
+      <PackagePath>PokemonControl\SwabluSCP.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\PokemonControl\VictiniLDM.xbf">
+      <PackagePath>PokemonControl\VictiniLDM.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Windows Kits\10\UnionMetadata\10.0.26100.0\Windows.winmd">
+      <PackagePath>WinMetadata\Windows.winmd</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pca_p\source\repos\IPokemon\IPokemon\bin\x86\Debug\Core\IPokemon.exe">
+      <PackagePath>IPokemon.exe</PackagePath>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx">
+      <Name>Microsoft.NET.CoreRuntime.2.2</Name>
+      <Version>2.2.31331.1</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreRuntime.2.2, MinVersion = 2.2.31331.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx">
+      <Name>Microsoft.NET.CoreRuntime.2.2</Name>
+      <Version>2.2.31331.1</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreRuntime.2.2, MinVersion = 2.2.31331.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx">
+      <Name>Microsoft.NET.CoreRuntime.2.2</Name>
+      <Version>2.2.31331.1</Version>
+      <Architecture>arm</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreRuntime.2.2, MinVersion = 2.2.31331.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx">
+      <Name>Microsoft.NET.CoreFramework.Debug.2.2</Name>
+      <Version>2.2.31327.1</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreFramework.Debug.2.2, MinVersion = 2.2.31327.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx">
+      <Name>Microsoft.NET.CoreFramework.Debug.2.2</Name>
+      <Version>2.2.31327.1</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreFramework.Debug.2.2, MinVersion = 2.2.31327.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx">
+      <Name>Microsoft.NET.CoreFramework.Debug.2.2</Name>
+      <Version>2.2.31327.1</Version>
+      <Architecture>arm</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreFramework.Debug.2.2, MinVersion = 2.2.31327.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.33519.0</Version>
+      <Architecture>ARM</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.33519.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\ARM\Microsoft.VCLibs.ARM.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.33519.0</Version>
+      <Architecture>ARM64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.33519.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\ARM64\Microsoft.VCLibs.ARM64.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.33519.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.33519.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\x64\Microsoft.VCLibs.x64.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.33519.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.33519.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\x86\Microsoft.VCLibs.x86.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+  </ItemGroup>
+</Project>

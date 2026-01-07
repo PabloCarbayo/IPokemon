@@ -1,0 +1,42 @@
+﻿<Page
+    x:Class="IPokemon.Combate_UnJugadorPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:IPokemon"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="270"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="Jugador" FontSize="36" FontWeight="Bold"
+                   HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,20,0,10"/>
+        <TextBlock Grid.Row="0" Grid.Column="1" Text="Máquina" FontSize="36" FontWeight="Bold"
+           HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,20,0,10"/>
+
+        <ContentControl x:ConnectionId='2' x:Name="jugadorControlHost" Grid.Row="1" Grid.Column="0"
+                      HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Margin="10,10,10,10"/>
+        <ContentControl x:ConnectionId='3' x:Name="maquinaControlHost" Grid.Row="1" Grid.Column="1"
+                      HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Margin="10,10,10,10"/>
+
+        <StackPanel Grid.Row="2" Grid.Column="0">
+            <Button x:ConnectionId='4' x:Name="bt_AtaqueDebil" Content="Ataque Débil" Grid.Row="2" Grid.Column="0" Margin="10,10,10,10"
+                                     HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+            <Button x:ConnectionId='5' x:Name="bt_AtaqueFuerte" Content="Ataque Fuerte" Grid.Row="2" Grid.Column="0" Margin="10,10,10,10" VerticalAlignment="Stretch" HorizontalAlignment="Stretch"                              />
+            <Button x:ConnectionId='6' x:Name="bt_Escudo" Content="Escudo" HorizontalAlignment="Stretch"                         Margin="10,10,10,10"/>
+            <Button x:ConnectionId='7' x:Name="bt_Cura" Content="Cura" HorizontalAlignment="Stretch"                       Margin="10,10,10,10" />
+            <Button x:ConnectionId='8' x:Name="bt_Revitalizar" Content="Revitalizar" HorizontalAlignment="Stretch"                              Margin="10,10,10,10"/>
+        </StackPanel>
+    </Grid>
+</Page>
+
